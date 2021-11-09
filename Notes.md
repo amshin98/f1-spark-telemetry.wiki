@@ -16,4 +16,5 @@
 * Try setting up the standalone master+workers then connecting to spark-shell using --master, can see workers on the executors page!
 * spark-submit can send jobs now, I realize I was using double backslash instead of double forward slash in the spark url
 * Still slow with 3 workers each with 2 cores and 1024 MB
-  * Try 4 with 2x2?
+  * Try 4 with 2x2? Still slow.
+* Going to look into the args being passed into spark-submit. And look into worker number and config, as I'm seeing no CPU usage but some memory usage in task manager.
