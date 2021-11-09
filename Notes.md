@@ -10,3 +10,10 @@
 * Runs slow, about 10 seconds of run time for every second of display. Compared to the notebook which seems instantaneous
 * Going to ask Dr. A about this during lab, not sure how to actually utilize these workers. Using spark-submit to send a job to them doesn't show any active jobs on the monitoring page, but rather the one that comes when running spark-shell. Try to use [this page](https://spark.apache.org/docs/latest/submitting-applications.html) to get it to run faster, but to no avail. Tried increasing the amount of memory given, tried using local[4] local[8] and local[*]
 
+## 11/8/21
+* Talk to Dr. A, he pointed out that the UDP data would have to be unpacked. I found some stuff online about doing it in Python, look into that
+* As for Spark running slowly, he said we could figure out a way to allow the class server to accept data. Or just have the data in a text file then have that as an input
+* Try setting up the standalone master+workers then connecting to spark-shell using --master, can see workers on the executors page!
+* spark-submit can send jobs now, I realize I was using double backslash instead of double forward slash in the spark url
+* Still slow with 3 workers each with 2 cores and 1024 MB
+  * Try 4 with 2x2?
