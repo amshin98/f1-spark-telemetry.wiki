@@ -24,3 +24,12 @@
   * I'm in favor of the class one, talk to Dr. A on Monday
 * For now the main todo is to test sending UDP data to a free EC2 instance or something like that
   * See https://github.com/ninedraft/python-udp/blob/master/server.py
+  * Works, pretty straightforward. Allow connections for a specified port from my IP
+* Got some simple packet reading functionality done, specifically the header. Thank you to Lily for telling me how this stuff works
+  * As a reminder, the first X bytes of a packet are the header. Parse that using unpack_from to see what kind of packet it is
+  * TODO: Ask Dr. A to set up remote connection accepting for the class server (give him our IP and desired port)
+  * TODO: Determine what data we want to show on our final dashboard. We don't want to forward everything to the class header!
+  * TODO: Get forwarding of relevant information working (simple UDP send to IP)
+  * TODO: Figure out what Python dashboarding/live data program we're using (DF's don't seem to be it)
+* TODO: Make the TODO's into issues
+  * T 
