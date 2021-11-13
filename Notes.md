@@ -18,3 +18,8 @@
 * Still slow with 3 workers each with 2 cores and 1024 MB
   * Try 4 with 2x2? Still slow.
 * Going to look into the args being passed into spark-submit. And look into worker number and config, as I'm seeing no CPU usage but some memory usage in task manager.
+
+## 11/13/21
+* Spark performance is a rabbithole I'm sure, so we can either broadcast udp from our PC to our own Spark cluster or use the class one
+  * I'm in favor of the class one, talk to Dr. A on Monday
+* For now the main todo is to test sending UDP data to a free EC2 instance or something like that
