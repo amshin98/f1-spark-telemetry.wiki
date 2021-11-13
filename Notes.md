@@ -23,3 +23,4 @@
 * Spark performance is a rabbithole I'm sure, so we can either broadcast udp from our PC to our own Spark cluster or use the class one
   * I'm in favor of the class one, talk to Dr. A on Monday
 * For now the main todo is to test sending UDP data to a free EC2 instance or something like that
+  * See https://github.com/ninedraft/python-udp/blob/master/server.py
