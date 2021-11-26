@@ -36,3 +36,10 @@
 ## 11/26/21
 * Get TCP communication working via an ssh tunnel
 * Going to set up forwarding from F1 to the class server
+* But first, what data to show?
+  * Must-haves
+    * Track and air temps
+    * Brake and tire temps
+    * Lap times graph
+  * Would be nice
+    * G force circle?
