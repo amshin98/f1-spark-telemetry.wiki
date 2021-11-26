@@ -32,3 +32,7 @@
   * TODO: Get forwarding of relevant information working (simple UDP send to IP)
   * TODO: Figure out what Python dashboarding/live data program we're using (DF's don't seem to be it)
 * TODO: Make the TODO's into issues
+
+## 11/26/21
+* Get TCP communication working via an ssh tunnel
+* Going to set up forwarding from F1 to the class server
