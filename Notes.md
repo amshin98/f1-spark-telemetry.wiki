@@ -38,8 +38,8 @@
 * Going to set up forwarding from F1 to the class server
 * But first, what data to show?
   * Must-haves
-    * Track and air temps
-    * Brake and tire temps
-    * Lap times graph
+    * Track and air temps (session packet)
+    * Brake and tire temps (telemetry packet)
+    * Lap times graph (lap data packet)
   * Would be nice
     * G force circle?
