@@ -46,3 +46,5 @@
 
 ## 11/30/21
 * I think instead of having a big dashboard thing, we just do lap distance vs lap time and indicate where we're fast/slow
+  * Have our fastest lap plotted on a graph (x = distance, y = time) and have some vertical line indicating where we are
+  * Have our current lap plotted on the same graph in a different color
