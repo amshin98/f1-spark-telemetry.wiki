@@ -43,3 +43,6 @@
     * Lap times graph (lap data packet)
   * Would be nice
     * G force circle?
+
+## 11/30/21
+* I think instead of having a big dashboard thing, we just do lap distance vs lap time and indicate where we're fast/slow
