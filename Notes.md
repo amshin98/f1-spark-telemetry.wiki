@@ -56,3 +56,6 @@
 1) Collect g force data over SLEEP_TIME and bundle
 2) Send to server
 3) Server averages g force data -> returns some string circle to represent g force data
+
+Proof of concept:
+![](https://i.imgur.com/WuKHatP.jpeg)
