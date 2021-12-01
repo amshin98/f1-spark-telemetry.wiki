@@ -59,3 +59,5 @@
 
 Proof of concept:
 ![](https://i.imgur.com/WuKHatP.jpeg)
+* Problems sending tcp data directly to spark
+  * Brain blast, do another socket read, then just use netcat with python print with flush to get it workin
