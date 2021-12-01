@@ -52,3 +52,7 @@
 ## 12/1/21
 * I think we can accumulate time and location data over SLEEP_TIME, bundle it into a string, then send it over TCP to the server
   * Then we use streaming to average the time and location data pairs and stick it in a df?
+* Ugh. Can't mutate shit in map, I'm thinking:
+1) Collect g force data over SLEEP_TIME and bundle
+2) Send to server
+3) Server averages g force data -> returns some string circle to represent g force data
